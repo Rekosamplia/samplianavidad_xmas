@@ -14,8 +14,8 @@
   PREHEADER:  Y hay que reconocer que se le da muy bien.
   IMÁGENES:   las rutas «images/...» son relativas. Antes de enviar, sube la carpeta /images
               a tu CDN o a la Design Library de SendGrid y sustituye «images/» por la URL absoluta.
-  BAJA:       {{{unsubscribe}}} = Dynamic Templates de SendGrid.
-              En Legacy/Marketing Campaigns usa <%asm_group_unsubscribe_raw_url%> o {{{unsubscribe}}}.
+  BAJA:       el enlace «darte de baja aquí» abre un email a info@samplia.com con el asunto
+              «Baja de comunicaciones de Samplia» (envío desde Outlook, sin gestor de envíos).
 -->
 <title>Nuestro mayor competidor trabaja solo una noche al año.</title>
 <!--[if mso]>
@@ -60,14 +60,14 @@
   <!-- ===== 01 · CABECERA ===== -->
   <tr><td class="px" style="padding:22px 32px;background:#FAF6F1;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-      <td valign="middle" width="200"><a href="https://www.samplia.com" target="_blank" style="text-decoration:none;"><img src="images/samplia-logo-claim.png" width="190" height="56" alt="Samplia · Turning tryers into buyers" style="display:block;width:190px;height:auto;border:0;"></a></td>
+      <td valign="middle" width="200"><a href="https://www.samplia.com" target="_blank" style="text-decoration:none;"><img src="images/samplia-logo-claim.png" width="190" height="56" alt="Samplia · Turning tryers into buyers" style="display:block;width:190px;height:auto;border:0;color:#E0203A;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;"></a></td>
       <td valign="middle" align="right" style="font-family:'DM Sans',Arial,sans-serif;font-size:10px;line-height:14px;letter-spacing:2px;color:#8A847C;font-weight:700;text-transform:uppercase;">Informe de competencia<br><span style="color:#E0203A;">Confidencial · 2026</span></td>
     </tr></table>
   </td></tr>
 
-  <!-- ===== 02 · HERO · GIF REVELACIÓN (fotograma 1 = expediente confidencial) ===== -->
+  <!-- ===== 02 · HERO · GIF REVELACIÓN (fotograma 0, 20 ms = Papá Noel identificado: es lo que muestra Outlook 2007-2019 para Windows; después arranca el tecleo y termina en la misma imagen) ===== -->
   <tr><td style="background:#0E0E12;">
-    <img src="images/samplia-hero-reveal.gif" width="600" height="750" class="fluid" alt="Expediente confidencial Nº 24/12. Competidor Nº1… identificado: Papá Noel, CEO y en activo desde el siglo IV." style="width:600px;max-width:600px;height:auto;background:#0E0E12;color:#ffffff;font-family:Arial,sans-serif;font-size:16px;">
+    <img src="images/samplia-hero-reveal.gif" width="600" height="750" class="fluid" alt="Informe de competencia: hemos localizado al principal competidor de Samplia. Identificado: Papá Noel, CEO en activo desde el siglo IV." style="width:600px;max-width:600px;height:auto;background:#0E0E12;color:#ffffff;font-family:Arial,sans-serif;font-size:16px;">
   </td></tr>
 
   <!-- ===== 03 · INTRO ===== -->
@@ -168,7 +168,7 @@
   <!-- ===== 09 · PIE ===== -->
   <tr><td class="px" style="padding:36px 48px 40px;background:#16161A;">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
-      <td class="stack" valign="middle"><a href="https://www.samplia.com" target="_blank"><img src="images/samplia-logo-claim-white.png" width="160" height="47" alt="Samplia · Turning tryers into buyers" style="display:block;width:160px;height:auto;border:0;"></a></td>
+      <td class="stack" valign="middle"><a href="https://www.samplia.com" target="_blank"><img src="images/samplia-logo-claim-white.png" width="160" height="47" alt="Samplia · Turning tryers into buyers" style="display:block;width:160px;height:auto;border:0;color:#FFFFFF;font-family:Arial,sans-serif;font-size:14px;font-weight:bold;"></a></td>
       <td class="stack" valign="middle" align="right" style="font-family:'DM Sans',Arial,sans-serif;font-size:13px;line-height:20px;padding-top:6px;">
         <a href="https://es.linkedin.com/company/samplia" target="_blank" style="color:#FFFFFF;font-weight:700;">LinkedIn</a>
         <span style="color:#55525A;">&nbsp;·&nbsp;</span>
@@ -178,7 +178,7 @@
       </td>
     </tr></table>
     <p style="margin:22px 0 0;font-family:'DM Sans',Arial,sans-serif;font-size:12px;line-height:19px;color:#9A96A0;">Smart Sampling y Consumer Insights. Conectamos marcas con personas.</p>
-    <p style="margin:14px 0 0;font-family:'DM Sans',Arial,sans-serif;font-size:11px;line-height:17px;color:#75717C;">Samplia Media, S.L. · Calle Resina 59J, 28021 Madrid · <a href="mailto:info@samplia.com" style="color:#9A96A0;text-decoration:underline;">info@samplia.com</a><br>Recibes este email porque mantienes una relación profesional con Samplia. Puedes <a href="{{{unsubscribe}}}" style="color:#9A96A0;text-decoration:underline;">darte de baja aquí</a>. Consulta nuestra <a href="https://www.samplia.com/aviso-legal" target="_blank" style="color:#9A96A0;text-decoration:underline;">información legal y de privacidad</a>.</p>
+    <p style="margin:14px 0 0;font-family:'DM Sans',Arial,sans-serif;font-size:11px;line-height:17px;color:#75717C;">Samplia Media, S.L. · Calle Resina 59J, 28021 Madrid · <a href="mailto:info@samplia.com" style="color:#9A96A0;text-decoration:underline;">info@samplia.com</a><br>Recibes este email porque mantienes una relación profesional con Samplia. Puedes <a href="mailto:info@samplia.com?subject=Baja%20de%20comunicaciones%20de%20Samplia" style="color:#9A96A0;text-decoration:underline;">darte de baja aquí</a>. Consulta nuestro <a href="https://www.samplia.com/aviso-legal" target="_blank" style="color:#9A96A0;text-decoration:underline;">aviso legal</a> y nuestra <a href="https://www.samplia.com/politica-privacidad" target="_blank" style="color:#9A96A0;text-decoration:underline;">política de privacidad</a>.</p>
   </td></tr>
 
 </table>
